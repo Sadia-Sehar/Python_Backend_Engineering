@@ -1,0 +1,3 @@
+Today, I learned about files.
+They make my programs remember.
+Appended lines succeed the old lines.
